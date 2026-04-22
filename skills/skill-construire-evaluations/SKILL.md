@@ -23,17 +23,20 @@ Construire des evaluations realistes pour la qualite de declenchement et la qual
 
 - La skill cible
 - Des exemples de prompts realistes, si disponibles
-- `references/motifs-evaluations.md`
+- Les cas de declenchement et de sortie deja problematiques, si connus
 
 ## Procedure
 
-1. Lire `references/motifs-evaluations.md`.
-2. Separer les cas de declenchement des cas de qualite de sortie.
+1. Separer les cas de declenchement des cas de qualite de sortie.
+2. Couvrir au minimum les deux dimensions suivantes :
+   - qualite de declenchement : doit declencher vs ne doit pas declencher ;
+   - qualite de sortie : ce que la skill doit produire concretement.
 3. Creer au minimum :
    - un cas nominal ;
    - un cas limite ;
    - un cas d entree incomplete ;
-   - un prompt voisin qui ne doit pas declencher.
+   - un prompt voisin qui ne doit pas declencher ;
+   - un cas de regression pour un echec passe connu, si disponible.
 4. Ecrire chaque cas dans une langue utilisateur realiste.
 5. Decrire le comportement attendu sous forme d assertions, pas de prose idealisee.
 6. Enregistrer les cas dans `evals/evals.json`.

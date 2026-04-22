@@ -1,13 +1,13 @@
 ---
 name: skill-structurer-ressources
-description: Utiliser ce skill quand il faut decider si une skill doit ajouter des references, scripts, assets ou fichiers d evaluation, et structurer ces repertoires pour que `SKILL.md` reste concis et facile a parcourir. Ne pas l utiliser pour ecrire les instructions centrales elles-memes. Keywords: references, scripts, assets, evals, progressive disclosure, folder layout.
+description: Utiliser ce skill quand il faut decider si une skill doit ajouter des scripts, assets ou fichiers d evaluation, et structurer ces repertoires pour que `SKILL.md` reste concis tout en gardant les contraintes decisives visibles dans la skill elle-meme. Ne pas l utiliser pour ecrire les instructions centrales elles-memes. Keywords: scripts, assets, evals, folder layout, self-contained skills.
 ---
 
 # Skill: structure des ressources de skill
 
 ## But
 
-Concevoir la structure des dossiers de support d une skill sans alourdir `SKILL.md`.
+Concevoir la structure des dossiers de support d une skill sans alourdir `SKILL.md` et sans rendre son execution dependante d un dossier `references/`.
 
 ## Quand utiliser
 
@@ -23,23 +23,22 @@ Concevoir la structure des dossiers de support d une skill sans alourdir `SKILL.
 ## Entrees
 
 - Le concept de skill cible ou un brouillon de `SKILL.md`
-- `references/tableau-decision-ressources.md`
+- La nature des contenus a extraire ou a conserver dans le corps principal
 
 ## Procedure
 
-1. Lire `references/tableau-decision-ressources.md`.
-2. Classer chaque bloc de contenu comme instructions centrales, materiel de reference, logique executable, ressource de sortie ou donnees d evaluation.
-3. Garder dans `SKILL.md` uniquement les instructions critiques pour l execution.
-4. Placer le detail lourd dans `references/` et indiquer exactement quand le lire.
-5. Placer la logique deterministe et repetable dans `scripts/`.
-6. Placer les gabarits de sortie ou les ressources binaires dans `assets/`.
-7. Ajouter `evals/` quand la skill doit etre testee en regression dans le temps.
+1. Classer chaque bloc de contenu comme instructions centrales, logique executable, ressource de sortie ou donnees d evaluation.
+2. Garder dans `SKILL.md` toutes les instructions et contraintes dont l agent a besoin presque a chaque execution.
+3. Deplacer dans `scripts/` uniquement la logique deterministe et repetable qui serait fragile ou inutilement verbale dans le skill.
+4. Placer dans `assets/` les gabarits de sortie ou les ressources binaires qui sont copies, transformes ou integres aux sorties.
+5. Ajouter `evals/` quand la skill doit etre testee en regression dans le temps.
+6. Eviter `references/` pour du contenu dont l absence casserait l execution normale du skill.
 
 ## Validation
 
 - `SKILL.md` reste lisible et compact.
 - Chaque fichier supplementaire existe pour une raison claire.
-- Les references sont a une etape de `SKILL.md`, sans imbrication profonde.
+- Les contraintes decisives sont visibles dans `SKILL.md`.
 - Les scripts sont justifies par la repetabilite ou la fiabilite.
 
 ## Sortie

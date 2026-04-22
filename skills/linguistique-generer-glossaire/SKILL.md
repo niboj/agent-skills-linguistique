@@ -53,7 +53,7 @@ La skill aide l agent a stabiliser le vocabulaire du projet, a reduire les ambig
 11. Rediger pour chaque entree une definition exhaustive, elaboree et contextualisee.
 12. Harmoniser les listes fermees de valeurs et les designations recurrentes.
 13. Identifier les entrees a ajouter en priorite, celles a fusionner et celles a valider.
-14. Utiliser le gabarit [references/gabarit-glossaire.md](/mnt/c/users/jobph02/git/agent-skills-linguistique/skills/linguistique-generer-glossaire/references/gabarit-glossaire.md) pour stabiliser la structure du glossaire.
+14. Utiliser le gabarit de sortie integre ci dessous pour stabiliser la structure du glossaire.
 15. Produire un glossaire directement exploitable ou une liste de fiches a creer selon la demande.
 
 ## Regles methodologiques
@@ -81,7 +81,11 @@ La skill aide l agent a stabiliser le vocabulaire du projet, a reduire les ambig
 
 ## Format de sortie attendu
 
-Produire le glossaire en Markdown en suivant le gabarit [references/gabarit-glossaire.md](/mnt/c/users/jobph02/git/agent-skills-linguistique/skills/linguistique-generer-glossaire/references/gabarit-glossaire.md).
+Produire le glossaire en Markdown en suivant cette structure :
+
+```markdown
+# Glossaire terminologique
+```
 
 Chaque entree doit contenir au minimum :
 
@@ -116,6 +120,10 @@ Regles de sortie :
 - Signaler explicitement les entrees a confirmer ou a completer.
 - Si le corpus est large, produire d abord les entrees prioritaires ou une liste de fiches a creer.
 - Maintenir une structure stable d une entree a l autre.
+- Rediger toutes les valeurs textuelles en francais.
+- Retenir un seul terme principal par concept.
+- Utiliser `A confirmer` quand une information necessaire ne peut pas etre etablie de facon fiable.
+- Eviter les definitions trop courtes, circulaires ou purement tautologiques.
 
 ## Exemple bref d utilisation
 

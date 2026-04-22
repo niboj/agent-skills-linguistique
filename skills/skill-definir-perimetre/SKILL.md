@@ -24,16 +24,19 @@ Transformer une demande initiale en un concept de skill bien cadre, assez etroit
 
 - Le besoin brut, la demande, le workflow ou l artefact source
 - Les skills existantes liees, s il y en a
-- `references/cadre-perimetre.md`
+- Les contraintes de portee deja connues, s il y en a
 
 ## Procedure
 
-1. Lire `references/cadre-perimetre.md`.
+1. Structurer l analyse autour de huit points : probleme utilisateur repetitif, artefact final souhaite, workflow par defaut, entrees requises, modes d echec frequents, non objectifs, skills adjacentes ou risque de chevauchement et ressources de dossier recommandees.
 2. Extraire l intention utilisateur repetitive, la sortie cible et le chemin par defaut.
 3. Definir la plus petite unite utile de capacite qui resout quand meme la tache reelle.
-4. Identifier ce qui doit rester hors de la skill et consigner des non-objectifs explicites.
-5. Comparer le concept aux skills adjacentes et signaler les chevauchements ou manques.
-6. Produire une note de cadrage avec des candidats de nom, les signaux de declenchement, un resume du workflow, les frontieres et les ressources recommandees.
+4. Preferer un type de sortie stable par skill.
+5. Si le workflow bifurque tot vers des domaines differents, scinder la skill.
+6. Garder les connaissances de domaine et les connaissances d evaluation dans des skills separees sauf si elles sont inseparables.
+7. Identifier ce qui doit rester hors de la skill et consigner des non-objectifs explicites.
+8. Comparer le concept aux skills adjacentes et signaler les chevauchements ou manques.
+9. Produire une note de cadrage avec des candidats de nom, les signaux de declenchement, un resume du workflow, les frontieres et les ressources recommandees.
 
 ## Validation
 

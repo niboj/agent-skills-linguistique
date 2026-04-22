@@ -48,7 +48,7 @@ La skill aide l agent a retenir un terme principal unique par concept, a documen
 9. Rediger tous les champs de la fiche en francais, y compris les notes et les justifications.
 10. Renseigner les synonymes, variantes et termes deconseilles sans multiplier les termes principaux.
 11. Rediger une definition exhaustive, elaboree et contextualisee qui explique clairement le concept, ses limites utiles et son emploi dans le domaine vise.
-12. Utiliser le gabarit de reference [references/gabarit-fiche-terme.md](/mnt/c/users/jobph02/git/agent-skills-linguistique/skills/linguistique-generer-fiche-terme/references/gabarit-fiche-terme.md) pour stabiliser la structure de sortie.
+12. Utiliser le gabarit de sortie integre ci dessous pour stabiliser la structure de sortie.
 13. Verifier la coherence entre le terme principal, la definition, le domaine, le contexte d usage et le statut.
 14. Produire la fiche selon le format de sortie attendu.
 
@@ -83,7 +83,7 @@ La skill aide l agent a retenir un terme principal unique par concept, a documen
 
 ## Format de sortie attendu
 
-Produire une fiche en Markdown en suivant le gabarit [references/gabarit-fiche-terme.md](/mnt/c/users/jobph02/git/agent-skills-linguistique/skills/linguistique-generer-fiche-terme/references/gabarit-fiche-terme.md).
+Produire une fiche en Markdown en suivant exactement ce gabarit :
 
 Le format minimal attendu contient les champs suivants dans cet ordre :
 
@@ -117,6 +117,9 @@ Regles de sortie :
 - Utiliser `A confirmer` quand une information necessaire ne peut pas etre etablie de facon fiable.
 - Ne jamais mettre plus d un terme principal.
 - Ne pas transformer le terme anglais en equivalent principal.
+- Rediger toutes les valeurs textuelles en francais.
+- Expliquer clairement le concept vise, son domaine et son contexte d usage.
+- Eviter une definition circulaire, trop courte ou inutilement jargonnante.
 
 ## Exemple bref d utilisation
 

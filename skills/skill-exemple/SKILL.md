@@ -18,15 +18,16 @@ Produire un court bref de travail Markdown a partir d une demande utilisateur in
 ## Entrees
 
 - Une demande utilisateur, meme incomplete.
-- `references/contexte.md` comme fichier de convention locale.
+- Les cinq sections de sortie obligatoires : `Goal`, `Inputs`, `Assumptions`, `Expected deliverable` et `Watchpoints`.
 
 ## Procedure
 
-1. Lire `references/contexte.md` et en extraire les sections requises.
-2. Identifier le besoin central, les contraintes et les inconnues.
-3. Produire un bref avec `Goal`, `Inputs`, `Assumptions`, `Expected deliverable` et `Watchpoints`.
-4. Garder le resultat concis et exploitable.
-5. Signaler ce qui manque avant que le travail puisse continuer.
+1. Identifier le besoin central, les contraintes et les inconnues.
+2. Produire un bref avec `Goal`, `Inputs`, `Assumptions`, `Expected deliverable` et `Watchpoints`.
+3. Garder la fiche courte.
+4. Distinguer clairement les faits, les hypotheses et les inconnues.
+5. Ne pas inventer des details absents de la demande.
+6. Signaler ce qui manque avant que le travail puisse continuer.
 
 ## Validation
 

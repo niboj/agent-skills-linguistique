@@ -19,13 +19,13 @@ Produire un resultat clair et reutilisable pour un cas d usage bien defini.
 
 - Une demande utilisateur avec un objectif clair.
 - Une source minimale ou un contexte suffisant pour produire la sortie attendue.
-- Les references locales du dossier `references/` quand elles existent.
+- Les contraintes locales decisives si le skill doit rester lie a un projet particulier.
 
 ## Procedure
 
-1. Lire les references locales pertinentes et relever les contraintes obligatoires.
-2. Identifier la sortie attendue, le niveau de detail requis et les informations manquantes.
-3. Rassembler les elements minimaux necessaires a la production du livrable.
+1. Identifier la sortie attendue, le niveau de detail requis et les informations manquantes.
+2. Rassembler les elements minimaux necessaires a la production du livrable.
+3. Si des contraintes locales sont necessaires a l execution, les rappeler explicitement dans le corps du skill plutot que de supposer un fichier annexe.
 4. Produire le contenu selon la structure cible du depot.
 5. Signaler explicitement les hypotheses, limites et informations manquantes.
 
@@ -34,7 +34,7 @@ Produire un resultat clair et reutilisable pour un cas d usage bien defini.
 - La sortie respecte une structure stable et lisible.
 - Les informations obligatoires sont presentes ou marquees comme inconnues.
 - Les hypotheses sont explicites.
-- Les references locales ont ete prises en compte quand elles existent.
+- Les contraintes locales decisives sont visibles directement dans le skill ou dans la demande.
 
 ## Sortie attendue
 

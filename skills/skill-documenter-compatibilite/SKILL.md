@@ -24,16 +24,16 @@ Documenter la compatibilite et les dependances sans polluer les instructions cen
 
 - La skill cible
 - Ses scripts, references et assets
-- `references/schema-compatibilite.md`
+- Les hypotheses d environnement deja identifiees
 
 ## Procedure
 
-1. Lire `references/schema-compatibilite.md`.
-2. Inventorier les runtimes requis, les CLI, les dependances de fichiers et les hypotheses.
-3. Distinguer les elements requis, optionnels et experimentaux.
-4. Documenter les notes de compatibilite dans un fichier de reference ou un document du depot, pas dans une longue prose au sein de `SKILL.md`.
-5. Si des metadonnees experimentales comme `allowed-tools` sont utilisees, les signaler explicitement comme experimentales.
-6. Garder une formulation concrete afin qu un autre mainteneur puisse juger la portabilite.
+1. Inventorier les runtimes ou shells supportes, les CLI ou interpreteurs requis, les hypotheses sur les fichiers locaux, les hypotheses reseau, les integrations optionnelles et les metadonnees experimentales ou restrictions d outils.
+2. Distinguer les elements requis, optionnels et experimentaux.
+3. Eviter de copier de longs guides d installation dans la skill.
+4. Ne pas presenter un outillage optionnel comme une exigence ferme.
+5. Documenter les notes de compatibilite dans une section courte et concrete afin qu un autre mainteneur puisse juger la portabilite.
+6. Si des metadonnees experimentales comme `allowed-tools` sont utilisees, les signaler explicitement comme experimentales.
 
 ## Validation
 

@@ -23,16 +23,19 @@ Transformer un artefact reel en candidat de skill reutilisable, ancre dans une e
 
 - L artefact source
 - D eventuelles corrections ou commentaires de revue
-- `references/methode-extraction.md`
+- Tout indice sur ce qui a reussi ou echoue dans l execution source
 
 ## Procedure
 
-1. Lire `references/methode-extraction.md`.
-2. Extraire la tache repetitive, la sortie cible et les criteres de succes.
+1. Extraire ce dont l utilisateur avait besoin de maniere repetitive.
+2. Identifier quelle forme de sortie a fonctionne et quels criteres de succes etaient implicites ou explicites.
 3. Consigner les corrections qui ont change le resultat de maniere significative.
-4. Separer les etapes reutilisables du contexte ponctuel.
-5. Proposer un concept de skill, une formulation probable de description et les references ou scripts necessaires.
-6. Transmettre le resultat a une skill de cadrage ou de redaction si une skill complete est necessaire.
+4. Identifier quel contexte devait etre fourni pour que le travail reussisse.
+5. Distinguer ce qui pourrait devenir des scripts ou des contraintes integrees au skill.
+6. Ecarter les identifiants ponctuels, le bruit de projet qui ne change pas l execution et les corrections stylistiques non repetables.
+7. Separer les etapes reutilisables du contexte ponctuel.
+8. Proposer un concept de skill, une formulation probable de description et les ressources minimales necessaires.
+9. Transmettre le resultat a une skill de cadrage ou de redaction si une skill complete est necessaire.
 
 ## Validation
 

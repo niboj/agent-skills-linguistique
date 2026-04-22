@@ -24,19 +24,22 @@ Reecrire une `description` de skill pour ameliorer la qualite de declenchement.
 
 - La description actuelle ou un brouillon
 - Des exemples realistes de prompts qui doivent et ne doivent pas declencher
-- `references/heuristiques-description.md`
+- Les faux positifs ou manques de declenchement deja observes
 
 ## Procedure
 
-1. Lire `references/heuristiques-description.md`.
-2. Identifier les intentions utilisateur reelles qui doivent declencher la skill.
-3. Identifier les intentions voisines qui ne doivent pas la declencher.
-4. Reecrire la description pour inclure :
+1. Identifier les intentions utilisateur reelles qui doivent declencher la skill.
+2. Identifier les intentions voisines qui ne doivent pas la declencher.
+3. Reecrire la description en partant de l usage, pas du theme.
+4. Faire apparaitre l artefact ou le workflow precis vise.
+5. Inclure des verbes realistes que les utilisateurs vont sous-entendre ou employer.
+6. Mentionner les frontieres de perimetre importantes quand les faux positifs sont probables.
+7. Reecrire la description pour inclure :
    - quand utiliser la skill ;
    - la sortie concrete ou l action attendue ;
    - les formulations probables des utilisateurs.
-5. Garder la description concise et specifique.
-6. Verifier la reecriture a l aide des exemples positifs et negatifs.
+8. Garder la description concise et specifique.
+9. Verifier la reecriture a l aide des exemples positifs et negatifs.
 
 ## Validation
 

@@ -23,16 +23,20 @@ Ameliorer la qualite d ecriture et la coherence entre skills sans elargir leur p
 
 - Un ou plusieurs fichiers `SKILL.md`
 - Les conventions du depot
-- `references/regles-style.md`
+- Les ecarts de style ou de lisibilite deja observes
 
 ## Procedure
 
-1. Lire `references/regles-style.md`.
-2. Preserver la capacite et le perimetre de la skill.
-3. Reserrer les sections vagues, repetitives ou generiques.
-4. Remplacer les conseils abstraits par des instructions directes.
-5. Aligner les titres, le style de check-list et le langage de validation sur le standard du depot.
-6. Laisser le detail de reference propre au domaine hors du corps lorsque c est possible.
+1. Preserver la capacite et le perimetre de la skill.
+2. Preferer des phrases imperatives courtes.
+3. Utiliser des comportements par defaut explicites.
+4. Garder des titres stables entre les skills.
+5. Utiliser des check-lists seulement quand elles apportent une vraie valeur d execution.
+6. Couper le remplissage et le contexte que le modele connait deja.
+7. Garder les skills portables en anglais et neutres, sauf besoin local explicite du depot.
+8. Reserrer les sections vagues, repetitives ou generiques.
+9. Remplacer les conseils abstraits par des instructions directes.
+10. Aligner les titres, le style de check-list et le langage de validation sur le standard du depot.
 
 ## Validation
 

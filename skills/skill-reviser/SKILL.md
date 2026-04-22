@@ -23,16 +23,15 @@ Passer une skill en revue comme artefact d ingenierie et produire des ameliorati
 
 - Le dossier de skill
 - Les skills voisines si un chevauchement est possible
-- `references/controles-revue.md`
+- Les defauts deja observes, si connus
 
 ## Procedure
 
-1. Lire `references/controles-revue.md`.
-2. Verifier d abord les champs du frontmatter.
-3. Passer en revue le perimetre, la qualite du declenchement, le chemin par defaut et la logique de validation.
-4. Verifier si les references, scripts et assets sont justifies.
-5. Identifier des defauts, risques et problemes de maintenabilite concrets.
-6. Proposer les changements par ordre de severite.
+1. Verifier d abord les champs du frontmatter.
+2. Passer en revue la qualite du declenchement, la coherence du perimetre, la precision des instructions, la qualite de la boucle de validation, la clarte de la portabilite et la couverture d evaluation.
+3. Verifier si les fichiers additionnels sont justifies et si la skill reste comprehensible sans dependance editoriale fragile.
+4. Identifier des defauts, risques et problemes de maintenabilite concrets.
+5. Proposer les changements par ordre de severite.
 
 ## Validation
 

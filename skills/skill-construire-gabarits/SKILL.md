@@ -23,16 +23,17 @@ Creer des gabarits reutilisables qui accelerent la creation de skills sans figer
 
 - Les conventions du depot
 - Le type de gabarit cible
-- `references/catalogue-gabarits.md`
+- Le niveau de generalite attendu
 
 ## Procedure
 
-1. Lire `references/catalogue-gabarits.md`.
-2. Choisir le plus petit gabarit qui repond au besoin de redaction vise.
+1. Choisir le plus petit gabarit qui repond au besoin de redaction vise.
+2. Privilegier l un des gabarits suivants selon le besoin : `SKILL.md` minimal, `SKILL.md` avance, `evals/evals.json`, check-list de revue, structure de dossier de skill ou note d usage de script.
 3. Garder des placeholders explicites et faciles a remplacer.
 4. Preferer une formulation portable a des exemples propres a un domaine, sauf si le gabarit est volontairement specialise.
 5. Inclure uniquement les champs et sections utiles par defaut.
 6. Ajouter une courte note d usage si le gabarit est susceptible d etre copie tel quel.
+7. Demarrer avec des choix affirmes, mais pas rigides.
 
 ## Validation
 
